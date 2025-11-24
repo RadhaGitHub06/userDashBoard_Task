@@ -5,10 +5,12 @@
 ---
 
 ## Preview
+<img width="1920" height="1080" alt="Screenshot (243)" src="https://github.com/user-attachments/assets/9a6916f3-d1df-4ce3-ba45-11b9b958f98a" />
+<img width="1920" height="1080" alt="Screenshot (242)" src="https://github.com/user-attachments/assets/b1104913-573a-4300-86b5-055644b1973e" />
+<img width="1920" height="1080" alt="Screenshot (241)" src="https://github.com/user-attachments/assets/4cc8b69a-7b36-4f57-b515-d59643ee1fdd" />
+<img width="1920" height="1080" alt="Screenshot (240)" src="https://github.com/user-attachments/assets/2871632d-9e55-4803-b2e4-17c31aa2785a" />
+<img width="1920" height="1080" alt="Screenshot (239)" src="https://github.com/user-attachments/assets/d09ee35b-d2cd-4644-94d4-db7d656d557b" />
 
-Design preview (floating navbar screenshot):
-
-[Design Preview](/mnt/data/0fe87cdc-25fd-4e8d-b330-a47f66d7a40d.png)
 
 ---
 
